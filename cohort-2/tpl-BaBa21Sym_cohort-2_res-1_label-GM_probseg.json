@@ -1,0 +1,6 @@
+{
+  "Description": "BaBa21 symmetric GM tissue probability map for ses-1 (mean age 276 days).",
+  "SourceFile": "derivatives/atlas/sub_BaBa21/ses-1/anat/sub-BaBa21_ses-1_space-CACP_label-GM_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub_BaBa21/ses-1/anat/sub-BaBa21_ses-1_space-CACP_label-GM_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceSHA256": "b81aab8ae00a52623e5add3a4e862e6f99103d3077cc947efc6ab8abfa28ae16"
+}

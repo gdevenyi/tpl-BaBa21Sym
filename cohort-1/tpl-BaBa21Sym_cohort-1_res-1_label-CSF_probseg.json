@@ -1,0 +1,6 @@
+{
+  "Description": "BaBa21 symmetric CSF tissue probability map for ses-0 (mean age 29 days).",
+  "SourceFile": "derivatives/atlas/sub_BaBa21/ses-0/anat/sub-BaBa21_ses-0_space-CACP_label-CSF_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub_BaBa21/ses-0/anat/sub-BaBa21_ses-0_space-CACP_label-CSF_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceSHA256": "9fc44c1b706fb0ae5b8874eb1bb6e30aee01e1b73b1e6c5011ca583b835fb7a0"
+}

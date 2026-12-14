@@ -1,0 +1,7 @@
+{
+  "Description": "Binary brain mask for ses-3 derived from tpl-BaBa21Sym_cohort-4_res-1_label-brain_probseg.nii.gz at threshold >= 0.5.",
+  "DerivedFrom": [
+    "cohort-4/tpl-BaBa21Sym_cohort-4_res-1_label-brain_probseg.nii.gz"
+  ],
+  "DerivationRule": "label-brain_probseg >= 0.5 (uint8, unscaled)"
+}

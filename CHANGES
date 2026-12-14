@@ -1,0 +1,9 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 curation of BaBa21 symmetric CACP-aligned developmental
+    baboon templates across 4 cohorts (ses-0 through ses-3) from OpenNeuro ds005424
+    v1.0.1 (CC0-1.0).
+  - Stored T1w and T2w volumes as scaled int16 with scl_inter = 0.0 (exact 0.0
+    background preserved), retained continuous [0, 1] float32 brain/CSF/GM/WM probsegs,
+    and derived unscaled uint8 desc-brain_mask (>= 0.5) per cohort.
+  - Added BIDS 1.11 / TemplateFlow 2.0.0 metadata, cohorts table, sidecars, LICENSE,
+    and README.md.

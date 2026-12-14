@@ -1,0 +1,7 @@
+{
+  "Description": "BaBa21 symmetric AC-PC (space-CACP) T1w developing baboon template for ses-3 (mean age 1712 days / 56.25 months).",
+  "SourceFile": "derivatives/template/sub_BaBa21/ses-3/anat/sub-BaBa21_ses-3_space-CACP_desc-average_padded_debiased_cropped_norm_symmetric_T1w.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/template/sub_BaBa21/ses-3/anat/sub-BaBa21_ses-3_space-CACP_desc-average_padded_debiased_cropped_norm_symmetric_T1w.nii.gz",
+  "SourceSHA256": "1142a4539ba0a8b488244932fa213deceb11b76e188a40d703064f9e1ac126ba",
+  "SkullStripped": false
+}

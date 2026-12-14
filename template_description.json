@@ -1,0 +1,81 @@
+{
+  "Identifier": "BaBa21Sym",
+  "Name": "BaBa21 Symmetric Longitudinal Developing Baboon Brain Template",
+  "Description": "Symmetric AC-PC aligned longitudinal T1w/T2w MRI template and CSF/GM/WM probability maps of the developing olive baboon (Papio anubis) brain across 4 age cohorts (1 to 56 months).",
+  "Authors": [
+    "Le Troter A",
+    "Meunier D",
+    "Bryant KL",
+    "Sein J",
+    "Bouziane S",
+    "Meguerditchian A"
+  ],
+  "License": "CC0-1.0",
+  "Species": "Papio anubis",
+  "Version": "1.0.1",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.18112/openneuro.ds005424.v1.0.1",
+    "https://github.com/arnaudletroter/BABACOOL"
+  ],
+  "Funding": [
+    "ERC-2016-STG 716931 (GESTIMAGE)",
+    "ANR-23-CE28-0029-01 (BabOnto)",
+    "ANR-16-CONV-0002 (ILCB)",
+    "ANR-11-INBS-0006 (France Life Imaging)"
+  ],
+  "BIDSVersion": "1.11.0",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "zooms": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "shape": [
+        335,
+        335,
+        335
+      ],
+      "origin": [
+        -67.0,
+        -77.800003,
+        -67.599998
+      ]
+    }
+  },
+  "cohort": {
+    "1": {
+      "name": "1 month (29 days)",
+      "age": [
+        0.95,
+        0.95
+      ],
+      "units": "months"
+    },
+    "2": {
+      "name": "9 months (276 days)",
+      "age": [
+        9.07,
+        9.07
+      ],
+      "units": "months"
+    },
+    "3": {
+      "name": "24.5 months (745 days)",
+      "age": [
+        24.48,
+        24.48
+      ],
+      "units": "months"
+    },
+    "4": {
+      "name": "56.2 months (1712 days)",
+      "age": [
+        56.25,
+        56.25
+      ],
+      "units": "months"
+    }
+  }
+}

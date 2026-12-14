@@ -1,0 +1,6 @@
+{
+  "Description": "BaBa21 symmetric WM tissue probability map for ses-0 (mean age 29 days).",
+  "SourceFile": "derivatives/atlas/sub_BaBa21/ses-0/anat/sub-BaBa21_ses-0_space-CACP_label-WM_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub_BaBa21/ses-0/anat/sub-BaBa21_ses-0_space-CACP_label-WM_desc-thr0p2_padded_symmetric_probseg.nii.gz",
+  "SourceSHA256": "d97ec789a5f631e3f9c24d910879267d6ec817524d55647389921a2c188ad7f7"
+}

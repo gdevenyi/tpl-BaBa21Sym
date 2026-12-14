@@ -1,0 +1,6 @@
+{
+  "Description": "BaBa21 continuous [0, 1] symmetric brain probability map for ses-2 (mean age 745 days).",
+  "SourceFile": "derivatives/atlas/sub_BaBa21/ses-2/anat/sub-BaBa21_ses-2_space-CACP_label-BM_desc-thr0p2_padded_symmetric_mask.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub_BaBa21/ses-2/anat/sub-BaBa21_ses-2_space-CACP_label-BM_desc-thr0p2_padded_symmetric_mask.nii.gz",
+  "SourceSHA256": "ad937ad59da242ae0dc454f0cbe2db120a4b4d29682d49920b0b9cd532704ec6"
+}
